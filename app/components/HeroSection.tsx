@@ -227,65 +227,19 @@ export default function HeroSection() {
               boxShadow: "30px 30px 80px rgba(58,50,44,0.18)",
             }}
           >
-            {/* Photo placeholder with elegant initials */}
-            <div
+            {/* Foto da Dra. Fátima */}
+            <img
+              src="/dra-fatima.jpg"
+              alt="Dra. Fátima — Cirurgia Facial"
               style={{
                 position: "absolute",
                 inset: 0,
-                display: "flex",
-                flexDirection: "column",
-                alignItems: "center",
-                justifyContent: "center",
-                background: "linear-gradient(160deg, #EDE4D8 0%, #D4BC98 60%, #C8A97E 100%)",
+                width: "100%",
+                height: "100%",
+                objectFit: "cover",
+                objectPosition: "center top",
               }}
-            >
-              <div
-                style={{
-                  width: 90,
-                  height: 90,
-                  borderRadius: "50%",
-                  border: "1.5px solid rgba(255,255,255,0.5)",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  marginBottom: 16,
-                }}
-              >
-                <span
-                  style={{
-                    fontFamily: "'Cormorant Garamond', Georgia, serif",
-                    fontSize: 32,
-                    fontWeight: 400,
-                    color: "rgba(255,255,255,0.85)",
-                  }}
-                >
-                  F
-                </span>
-              </div>
-              <span
-                style={{
-                  fontFamily: "'Inter', sans-serif",
-                  fontSize: 12,
-                  letterSpacing: "0.2em",
-                  textTransform: "uppercase",
-                  color: "rgba(255,255,255,0.6)",
-                }}
-              >
-                Dra. Fátima
-              </span>
-              <span
-                style={{
-                  fontFamily: "'Inter', sans-serif",
-                  fontSize: 11,
-                  letterSpacing: "0.12em",
-                  textTransform: "uppercase",
-                  color: "rgba(255,255,255,0.4)",
-                  marginTop: 6,
-                }}
-              >
-                Cirurgia Facial
-              </span>
-            </div>
+            />
 
             {/* Decorative corner lines */}
             <div
